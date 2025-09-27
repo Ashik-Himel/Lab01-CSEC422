@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Notes Sharing Platform</title>
+    <base href="/" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      header,
+      footer {
+        background: #333;
+        color: #fff;
+        padding: 1rem;
+      }
+      nav a {
+        margin: 0 0.5rem;
+        color: #fff;
+      }
+      main {
+        padding: 1rem;
+      }
+      table,
+      th,
+      td {
+        border: 1px solid #000;
+        border-collapse: collapse;
+        padding: 4px;
+      }
+      figure {
+        margin: 1rem 0;
+      }
+      canvas {
+        border: 1px solid #000;
+      }
+      dialog {
+        border: 1px solid #000;
+        padding: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <hgroup>
+        <h1>Student Notes Sharing Platform</h1>
+        <h2><small>Beta</small></h2>
+      </hgroup>
+      <nav>
+        <menu>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Upload</a></li>
+          <li><a href="#">Browse</a></li>
+        </menu>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Introduction</h2>
+        <p>
+          Welcome to <abbr title="HyperText Markup Language">HTML5</abbr> demo.
+          Here we <em>demonstrate</em> nearly <strong>all tags</strong>.
+          <span style="color: blue">This is a span demo</span>.
+        </p>
+        <blockquote cite="https://example.com">
+          “Knowledge shared is knowledge squared.” <cite>Anonymous</cite>
+        </blockquote>
+        <address>Contact us at: info@example.com</address>
+        <p><dfn>Note</dfn>: a short piece of writing for study.</p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>Headings Demo</h2>
+        <h3>Subheading</h3>
+        <h4>Sub-subheading</h4>
+        <h5>Level 5 heading</h5>
+        <h6>Level 6 heading</h6>
+      </section>
+
+      <section>
+        <h2>Lists</h2>
+        <ul>
+          <li>Unordered item 1</li>
+          <li>Unordered item 2</li>
+        </ul>
+        <ol>
+          <li>Ordered item 1</li>
+          <li>Ordered item 2</li>
+        </ol>
+        <dl>
+          <dt>HTML</dt>
+          <dd>Markup language for web pages</dd>
+          <dt>CSS</dt>
+          <dd>Language for styling</dd>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Form Demo</h2>
+        <form>
+          <fieldset>
+            <legend>Upload Note</legend>
+            <label for="title">Title:</label>
+            <input id="title" name="title" type="text" /><br />
+            <label for="subject">Subject:</label>
+            <select id="subject">
+              <optgroup label="Science">
+                <option>Math</option>
+                <option>Physics</option>
+              </optgroup></select
+            ><br />
+            <label for="tag">Tag:</label>
+            <input list="tags" id="tag" />
+            <datalist id="tags">
+              <option value="Algebra"></option>
+              <option value="Geometry"></option></datalist
+            ><br />
+            <textarea placeholder="Write description..."></textarea><br />
+            <output id="out">Form output</output><br />
+            <meter value="0.6">60%</meter><br />
+            <progress value="40" max="100"></progress><br />
+            <button type="submit">Submit</button>
+          </fieldset>
+        </form>
+      </section>
+
+      <section>
+        <h2>Table Demo</h2>
+        <table>
+          <caption>
+            Notes Table
+          </caption>
+          <colgroup>
+            <col span="1" style="background: #f0f0f0" />
+            <col span="1" />
+          </colgroup>
+          <thead>
+            <tr>
+              <th>Topic</th>
+              <th>Score</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><data value="95">Math</data></td>
+              <td>95</td>
+            </tr>
+            <tr>
+              <td>Physics</td>
+              <td>90</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2">End of Table</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <section>
+        <h2>Media & Graphics</h2>
+        <figure>
+          <img src="assets/images/note.webp" alt="Note image" usemap="#map1" />
+          <figcaption>Sample Note</figcaption>
+          <map name="map1">
+            <area
+              shape="rect"
+              coords="34,44,270,350"
+              alt="Note Area"
+              href="#"
+            />
+          </map>
+        </figure>
+        <picture width="300">
+          <source
+            srcset="assets/images/note.webp"
+            media="(max-width: 600px)"
+            width="300"
+          />
+          <img src="assets/images/note2.jpg" alt="Note" width="300" />
+        </picture>
+        <audio controls>
+          <source src="assets/audios/audio.mp3" type="audio/mpeg" />
+        </audio>
+        <video controls width="300">
+          <source src="assets/videos/video.mp4" type="video/mp4" />
+          <track
+            src="subtitles.vtt"
+            kind="subtitles"
+            srclang="en"
+            label="English"
+          />
+        </video>
+        <embed src="assets/images/note3.svg" type="image/svg+xml" width="200" />
+        <object data="note.pdf" type="application/pdf">
+          <param name="autoplay" value="true" />
+        </object>
+        <iframe src="https://example.com"></iframe>
+        <canvas id="myCanvas" width="100" height="50"></canvas>
+        <svg width="100" height="100">
+          <circle cx="50" cy="50" r="40" stroke="green" fill="yellow" />
+        </svg>
+      </section>
+
+      <section>
+        <h2>Text Semantics</h2>
+        <p>
+          <mark>Highlighted</mark> text <s>old</s> <u>underline</u>. Math:
+          <var>x</var><sup>2</sup> + y<sub>2</sub>
+        </p>
+        <p>
+          <ruby>漢 <rt>Kan</rt><rp>(</rp><rt>ji</rt><rp>)</rp></ruby>
+        </p>
+        <p>
+          Keyboard: <kbd>Ctrl</kbd>+<kbd>C</kbd>, Output: <samp>Hello</samp>
+        </p>
+        <p>Inline code: <code>console.log('Hi')</code></p>
+        <p><bdi>مرحبا</bdi> and <bdo dir="rtl">text</bdo></p>
+        <p><q cite="https://example.com">Inline quote</q></p>
+        <p><i>Italic</i> <b>Bold</b> <em>Emphasis</em></p>
+        <pre>
+function hello() {
+  console.log("Preformatted code block");
+}
+      </pre
+        >
+      </section>
+
+      <section>
+        <h2>Interactive</h2>
+        <details>
+          <summary>More Info</summary>
+          <p>Hidden text inside details.</p>
+        </details>
+        <dialog open>
+          <p>This is a dialog window</p>
+        </dialog>
+        <template id="tpl"><p>Hidden template content</p></template>
+      </section>
+
+      <section>
+        <h2>Search</h2>
+        <search>
+          <form><input type="search" placeholder="Search notes..." /></form>
+        </search>
+      </section>
+    </main>
+
+    <footer>
+      <p><ins>Updated</ins> <del>Old</del></p>
+      <time datetime="2025-09-22">September 22, 2025</time>
+    </footer>
+
+    <noscript>Your browser does not support JavaScript!</noscript>
+
+    <script>
+      const c = document.getElementById("myCanvas");
+      if (c.getContext) {
+        const ctx = c.getContext("2d");
+        ctx.fillStyle = "red";
+        ctx.fillRect(10, 10, 80, 30);
+      }
+    </script>
+  </body>
+</html>
